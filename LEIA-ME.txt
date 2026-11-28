@@ -1,0 +1,40 @@
+ACERVO DE ESTUDO E PREGAÇÃO - versão site (sem depender do Claude)
+
+ARQUIVOS (envie todos, mantendo a pasta "biblioteca" dentro da pasta do site)
+index.html, sw.js, manifest.webmanifest, icon-192.png, icon-512.png, turma.json
+biblioteca/ (12 arquivos .dat, cerca de 26 MB no total)
+
+PUBLICAR NO COMPUTADOR (GitHub Pages, gratuito)
+1. Descompacte o arquivo ZIP no computador. Você vai ter uma pasta com os 6 arquivos acima.
+2. Crie uma conta em github.com (ou entre na sua).
+3. Crie um repositório novo (New repository). Dê um nome sem espaços, como "turma-biblica". Deixe como Public. Crie.
+4. Na página do repositório, use "uploading an existing file" (ou Add file > Upload files). Abra a pasta descompactada, selecione TUDO (os 6 arquivos e também a pasta "biblioteca") e arraste para a janela. Não envie o ZIP. Se o GitHub reclamar da quantidade de arquivos, envie primeiro os 6 arquivos soltos, depois repita o envio para o conteúdo da pasta "biblioteca", criando uma pasta com esse nome (digite biblioteca/ antes do nome do arquivo na criação).
+5. Aguarde terminar o envio e clique em "Commit changes".
+6. Vá em Settings > Pages. Em "Build and deployment", escolha "Deploy from a branch", selecione a branch "main" e a pasta "/ (root)". Clique em Save.
+7. Espere de 1 a 3 minutos. A página mostrará o endereço do site, no formato https://SEUUSUARIO.github.io/turma-biblica/
+8. Abra o endereço no celular, confira, e passe o link aos alunos. Os passos podem mudar com o tempo: confira a ajuda do GitHub se algum nome de botão for diferente.
+
+ATUALIZAR O MATERIAL DA TURMA
+1. Na ferramenta (no Claude ou no próprio site, com Modo professor ligado), marque os sermões para a turma, publique avisos e dúvidas respondidas e defina seu contato.
+2. Em Material da turma, toque em Exportar pacote. Salve o arquivo turma.json.
+3. No repositório do GitHub, use Add file > Upload files e envie o novo turma.json (com o mesmo nome, ele substitui o antigo). Clique em Commit changes.
+4. Os alunos veem a mudança na próxima vez que abrirem com internet. Avise pelo grupo.
+ATENÇÃO: o pacote novo substitui o anterior. Exporte sempre do aparelho que tem todos os sermões e avisos que devem aparecer.
+
+DÚVIDAS DOS ALUNOS
+- O aluno escreve a dúvida na tela Dúvidas e envia ao professor por WhatsApp, e-mail ou formulário, conforme o contato que você cadastrou.
+- Para que todos vejam a resposta, publique-a no mural (pergunta e resposta, sem identificar o aluno) e exporte o pacote.
+- O número de WhatsApp, o e-mail e o formulário que você cadastrar ficam PÚBLICOS no site.
+
+SEUS DADOS
+Sermões, marcações, obras importadas e plano de leitura ficam no navegador de cada pessoa. Use o backup (Acervo > Como usar e backup) para levar dados entre aparelhos, inclusive da versão do Claude para o site.
+
+NÃO ESTÁ NESTA VERSÃO
+IA (preparar aula pela revista, traduzir verbetes, comentário gerado por IA) existe só na versão de criação, no Claude. O texto da ACF não foi incluído por causa de direitos autorais; o texto padrão é a Tradução Brasileira. Gerar e ler PDFs precisam de internet.
+
+LICENÇAS
+Veja "Créditos e licenças" na tela inicial.
+
+BIBLIOTECA DA TURMA (domínio público, em inglês)
+Comentários de Matthew Henry, João Calvino, Scofield, Gaebelein e F. B. Meyer; referências cruzadas (Treasury of Scripture Knowledge); dicionário bíblico de Easton e Smith. Ficam na pasta "biblioteca" e só são baixados quando o aluno os abre (no painel Estudar do versículo e em Dicionários). Depois da primeira abertura, ficam guardados no aparelho. Os arquivos são grandes (o de Calvino tem uns 8 MB): na primeira abertura, use Wi-Fi.
+Calvino, Scofield e outros são de tradições diferentes da pentecostal clássica. Os alunos veem um aviso para comparar com a Declaração de Fé da igreja.
