@@ -1,8 +1,123 @@
 {
  "versao": 1,
- "atualizado": "",
- "sermoes": [],
+ "atualizado": "2026-11-29T13:16:56.751Z",
+ "sermoes": [
+  {
+   "apl": "",
+   "ativ": "",
+   "aureo": "",
+   "base": "Gênesis 1.1",
+   "con": "",
+   "id": "sm1794694987529",
+   "ideia": "Nsisbsnjwbe",
+   "intro": "Neienejsnnwmwbdhd",
+   "mats": [],
+   "md": [
+    {
+     "aut": "Almeida Corrigida Fiel",
+     "ref": "Gênesis 1.1",
+     "tipo": "Anotação",
+     "tit": "Gênesis 1.1",
+     "txt": "1 No princípio criou Deus o céu e a terra."
+    }
+   ],
+   "obj": "",
+   "perg": "",
+   "pontos": [
+    {
+     "d": "Herirnos eje",
+     "t": "Como Deus cria "
+    },
+    {
+     "d": "",
+     "t": ""
+    }
+   ],
+   "pronto": true,
+   "tipo": "Sermão",
+   "tit": "O Deus que cria",
+   "upd": 1794695057549
+  },
+  {
+   "apl": "Convide cada aluno a identificar uma coisa do passado que precisa deixar para trás e um passo concreto de crescimento espiritual para esta semana, como oração, leitura bíblica ou participação na congregação. Lembre que a esperança da volta de Cristo deve gerar santidade, perseverança e serviço, e não ansiedade ou acomodação.",
+   "ativ": "Dinâmica da linha de chegada: desenhe no quadro uma pista com uma meta. Cada aluno escreve num papel uma coisa que quer deixar para trás e outra que quer alcançar espiritualmente. Alguns voluntários compartilham, se desejarem, e a classe encerra orando uns pelos outros. Como tarefa para casa, peça que leiam Filipenses 3 inteiro durante a semana.",
+   "aureo": "Prossigo para o alvo, pelo prêmio da soberana vocação de Deus em Cristo Jesus (Fp 3.14). Observação ao professor: o texto-fonte chegou com trechos ilegíveis; confira o versículo na Bíblia antes da aula.",
+   "base": "Filipenses 3.7-21 (com destaque para os versículos 12 a 14 e 20)",
+   "con": "Paulo mostra que a vida cristã é uma corrida com meta certa. Quem conhece a Cristo avança com humildade, deixa o passado e se firma na esperança de que o Senhor virá e transformará os seus. Encerre com uma oração pedindo a Deus perseverança e um coração voltado para o céu.",
+   "id": "sm1794710761774",
+   "ideia": "Paulo, que conheceu Cristo de forma profunda, afirma que ainda não chegou à meta. Por isso esquece o que ficou para trás, avança para o que está adiante e vive na expectativa da volta do Salvador, que transformará nosso corpo mortal em corpo glorioso.",
+   "intro": "Comece perguntando à classe: alguém já correu uma prova, ou já acompanhou uma, e sabe o que significa manter os olhos na linha de chegada? Explique que Paulo usa essa imagem em Filipenses 3. Ele era um apóstolo experiente e, mesmo assim, não se considerava um cristão pronto. A lição mostra que o crescimento na fé é contínuo e que o cristão tem uma esperança certa. Observação: partes do texto da revista estavam corrompidas, então o esboço segue o conteúdo legível e o texto bíblico de Filipenses 3.",
+   "mats": [],
+   "md": [],
+   "obj": "Mostrar que o cristão, mesmo sem ter alcançado a perfeição, deve avançar com firmeza rumo ao alvo de Cristo, vivendo agora como cidadão do céu e aguardando a transformação do corpo na vinda do Senhor.",
+   "perg": "1. O que Paulo quis dizer ao afirmar que ainda não alcançou o alvo, e como isso nos ensina humildade? 2. O que significa esquecer o que ficou para trás e avançar para o que está adiante? Que coisas do passado podem nos atrasar na caminhada? 3. Que sinais mostram que alguém vive como inimigo da cruz de Cristo, segundo Filipenses 3.18-19? 4. Como a esperança da volta de Cristo e da transformação do nosso corpo influencia nossas decisões diárias? 5. De que maneira podemos viver como cidadãos do céu enquanto ainda estamos neste mundo?",
+   "pontos": [
+    {
+     "d": "Paulo considera perda tudo o que antes lhe dava prestígio, para ganhar a Cristo e ser achado nele. A justiça que importa vem da fé, não de méritos próprios. Conhecer a Cristo envolve também a comunhão nos seus sofrimentos e o poder da sua ressurreição. Aplique mostrando que a vida cristã começa e continua pelo relacionamento com o Senhor.",
+     "t": "1. Conhecer a Cristo vale mais que qualquer conquista"
+    },
+    {
+     "d": "O apóstolo reconhece que não alcançou a perfeição final e, por isso, avança. A imagem é a do corredor: esquece o que ficou para trás (erros, glórias passadas, mágoas) e se estende para o que está adiante. O alvo é o prêmio da vocação celestial em Cristo Jesus. Destaque que humildade e perseverança caminham juntas, e que o cristão maduro é o que continua avançando.",
+     "t": "2. Ainda não cheguei, mas prossigo"
+    },
+    {
+     "d": "Paulo exorta os que são maduros a pensar da mesma maneira e a andar conforme o que já alcançaram. Ele convida os irmãos a imitá-lo e a observar os que vivem segundo o modelo apostólico. Também alerta contra os que vivem como inimigos da cruz, cujo deus é o ventre e que só pensam nas coisas terrenas. A classe pode refletir sobre exemplos de fé que seguimos e sobre os desvios que devemos evitar.",
+     "t": "3. Maturidade e unidade no caminhar"
+    },
+    {
+     "d": "Diferentemente dos que pensam só no terreno, o cristão pertence ao céu e de lá espera o Salvador, o Senhor Jesus Cristo. Ele transformará o corpo da nossa humilhação para ser semelhante ao corpo da sua glória, pelo poder com que sujeita a si todas as coisas. A cidadania celestial não nos afasta do mundo, mas orienta como vivemos nele: com esperança, santidade e compromisso com o Reino.",
+     "t": "4. Nossa cidadania está nos céus"
+    }
+   ],
+   "pronto": true,
+   "tipo": "Aula de EBD",
+   "tit": "Prosseguindo para o alvo: a vida cristã como uma corrida rumo à cidadania celestial",
+   "upd": 1794710799048
+  },
+  {
+   "apl": "",
+   "ativ": "",
+   "aureo": "",
+   "base": "Ezequiel 37.1-12",
+   "con": "",
+   "id": "sm1795555392961",
+   "ideia": "Poder de Deus para restaurar",
+   "intro": "- Introdução ao capítulo 37\n- Deus chama o povo de Israel \n- história do povo de Israel \n- Cativeiro babilônico \n- Ezequiel",
+   "mats": [],
+   "md": [],
+   "obj": "",
+   "perg": "",
+   "pontos": [
+    {
+     "d": "A mão do SENHOR\":** expressão recorrente em Ezequiel (1.3; 3.14, 22; 8.1; 40.1), indicando a iniciativa e o poder divinos sobre o profeta. Quem conduz é Deus.\n\n",
+     "t": "A mão que que conduz"
+    },
+    {
+     "d": "- **\"Vale\"** (*biq'ah*): planície aberta, provavelmente o mesmo cenário de 3.22-23.\nEzequiel 3.22-23\n22 E a mão do Senhor estava sobre mim ali, e ele me disse: Levanta-te, e sai ao vale, e ali falarei contigo.\n23 E levantei-me, e saí ao vale, e eis que a glória do Senhor estava ali, como a glória que vi junto ao rio Quebar; e caí sobre o meu rosto.",
+     "t": "Da glória a ruína "
+    },
+    {
+     "d": "- *\"Me fez passar em volta\"*: Deus faz o profeta observar tudo de perto. Antes da promessa, ele precisa encarar a realidade sem maquiagem.\n- *\"Mui numerosos\"*: a morte é extensa, não um caso isolado.\n- *\"Sequíssimos\"* (hebraico *yebashim meód*): \"secos em grande medida\". Indica morte antiga e ausência total de vida. Não há sinal de recuperação natural.",
+     "t": "Deus conduz o profeta para ver o cenário "
+    },
+    {
+     "d": "",
+     "t": ""
+    }
+   ],
+   "pronto": true,
+   "tipo": "Sermão",
+   "tit": "DEUS QUE TRÁS VIDA ",
+   "upd": 1795561369968
+  }
+ ],
  "avisos": [],
- "contato": {},
- "duvidas": []
+ "contato": {
+  "whatsapp": "5584994118961",
+  "email": "p.vieirajs@gmail.com",
+  "formulario": ""
+ },
+ "duvidas": [],
+ "arquivos": [],
+ "obras": []
 }
