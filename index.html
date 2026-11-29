@@ -104,7 +104,7 @@ body.sa [data-ai],body.sa #s-ebd,body.sa #ebdimp{display:none!important}
 <div id="b1">
 <div class="pick"><select id="bl" aria-label="Livro"></select><select id="bc" aria-label="Capítulo"></select></div>
 <div class="pickt"><select id="ta" aria-label="Tradução"></select><select id="tb2" aria-label="Comparar com"></select></div>
-<div class="row"><button class="btn p" id="lbc">Ver comentários deste capítulo</button></div>
+<div class="row"><button class="btn p" id="lbc">Ver comentários deste capítulo</button><button class="btn" id="lbq">Perguntar ao professor</button></div>
 <div id="bv" class="read"></div>
 <div class="row"><button class="btn s" id="bp">Capítulo anterior</button><button class="btn s" id="bn">Próximo capítulo</button></div>
 <p class="meta">Texto: Tradução Brasileira (domínio público). Toque nos versículos para selecioná-los.</p>
@@ -178,7 +178,7 @@ body.sa [data-ai],body.sa #s-ebd,body.sa #ebdimp{display:none!important}
 <div class="rdnav"><button class="btn s" data-rd="prev">Anterior</button><span>Página <input id="rdp" type="number" min="1" style="width:78px;margin:0;display:inline-block"> de <span id="rdN"></span></span><button class="btn s" data-rd="next">Próxima</button></div>
 <div id="rdx" class="hide"></div><article id="rdc" class="rdc"></article>
 <div class="rdnav"><button class="btn" data-rd="prev">Página anterior</button><button class="btn p" data-rd="next">Próxima página</button></div></div>
-<div class="vp hide" id="vp"><div class="vph"><b id="vpt"></b><button class="btn s" id="vpx">Fechar</button></div><div class="chips" id="vpc" style="margin:0 -16px;padding-left:16px"><button class="chip on" data-vt="t">Traduções</button><button class="chip" data-vt="c">Comentários e tópicos</button><button class="chip" data-vt="m">Marcar</button></div><div id="vpb"></div></div>
+<div class="vp hide" id="vp"><div class="vph"><b id="vpt"></b><button class="btn s" id="vpx">Fechar</button></div><div class="chips" id="vpc" style="margin:0 -16px;padding-left:16px"><button class="chip on" data-vt="t">Traduções</button><button class="chip" data-vt="c">Comentários e tópicos</button><button class="chip" data-vt="m">Marcar</button><button class="chip" data-vt="d">Dúvida</button></div><div id="vpb"></div></div>
 <div class="bar hide" id="stw" style="top:8px;bottom:auto;background:#b3261e;color:#fff;z-index:70"><span>Seu navegador não está guardando os dados. Copie o backup para não perder o sermão.</span><button class="btn s" data-bk="1">Copiar backup</button></div>
 <div class="bar hide" id="toast"><span id="tmsg"></span><button class="btn s hide" id="tgo">Ver</button></div>
 <nav><button id="n-home" class="on">Início</button><button id="n-bib">Bíblia</button><button id="n-lex" class="x">Dicionários</button><button id="n-nave" class="x">Tópicos</button><button id="n-acervo">Acervo</button><button id="n-minha" class="x">Minha biblioteca</button><button id="n-modelos" class="x">Modelos</button><button id="n-serm">Sermões</button><button id="n-turma" class="x">Turma</button><button id="n-duvidas" class="x">Dúvidas</button></nav>
@@ -428,6 +428,8 @@ document.addEventListener("click",function(ev){var b=ev.target.closest("[data-dv
 if(b.dataset.dvx){if(confirm("Apagar esta dúvida do mural?")){sv("acervo:faq",ld("acervo:faq",[]).filter(function(x){return x.id!==b.dataset.dvx}));dvf();toast("Removida. Exporte o pacote para atualizar o site.")}return}
 if(a==="sc"){var w=$("dc-w").value.replace(/\D/g,""),e=$("dc-e").value.trim(),f=$("dc-f").value.trim();if(f&&!/^https?:\/\//i.test(f)){alert("O link do formulário deve começar com http:// ou https://");return}sv("acervo:contato",{whatsapp:w,email:e,formulario:f});toast("Contato salvo. Exporte o pacote para publicar.");dvl()}
 else if(a==="sf"){var q=$("dq-q").value.trim(),r=$("dq-r").value.trim();if(!q||!r){alert("Preencha a pergunta e a resposta.");return}var L=ld("acervo:faq",[]);L.unshift({id:"d"+Date.now(),q:q,r:r,upd:Date.now()});sv("acervo:faq",L);$("dq-q").value="";$("dq-r").value="";dvf();toast("Publicado no mural. Exporte o pacote para atualizar o site.")}
+else if(a==="pwa"||a==="pem"){var pq=$("dp-q").value.trim();if(!pq){alert("Escreva sua dúvida primeiro.");return}var ct2=ctt(),pn=$("dp-n").value.trim(),pm="Dúvida da turma sobre "+DVCTX+(pn?" ("+pn+")":"")+":\n"+pq;
+if(a==="pwa")window.open("https://wa.me/"+(ct2.whatsapp||"")+"?text="+encodeURIComponent(pm),"_blank");else window.location.href="mailto:"+(ct2.email||"")+"?subject="+encodeURIComponent("Dúvida da turma")+"&body="+encodeURIComponent(pm)}
 else if(a==="wa"||a==="em"){var qq=$("dv-q").value.trim();if(!qq){alert("Escreva sua dúvida primeiro.");return}var ct=ctt(),mt=$("dv-m").value,nome=$("dv-n").value.trim(),msg="Dúvida da turma"+(mt?" sobre "+mt:"")+(nome?" ("+nome+")":"")+":\n"+qq;
 if(a==="wa")window.open("https://wa.me/"+(ct.whatsapp||"")+"?text="+encodeURIComponent(msg),"_blank");else window.location.href="mailto:"+(ct.email||"")+"?subject="+encodeURIComponent("Dúvida da turma")+"&body="+encodeURIComponent(msg)}});
 var BIB={},DIC=null;
@@ -503,6 +505,16 @@ function add(t,hd){if(cur&&cur.length+t.length>3000){pages.push(cur.trim());cur=
 for(var i=0;i<refs.length;i++){st("Lendo capítulo "+(i+1)+" de "+refs.length+"...");var href=man[refs[i].getAttribute("idref")];if(!href)continue;var fn=z.file(decodeURIComponent(base+href))||z.file(base+href);if(!fn)continue;
 var doc=dp.parseFromString(await fn.async("string"),"text/html");if(!doc.body)continue;doc.body.querySelectorAll("h1,h2,h3,h4,p,li").forEach(function(e){var t=e.textContent.replace(/\s+/g," ").trim();if(!t)return;if(/^H[1-4]$/.test(e.tagName))add("## "+t,e.tagName!=="H4");else add(t,false)})}
 if(cur.trim())pages.push(cur.trim());LASTTOC=toc;return pages}
+var DVCTX="";
+function dvTab(v){var c=ctt(),ref=vref(v);DVCTX=ref;
+if(DB&&!canShare())return'<p class="empty">As dúvidas funcionam no site da turma, que o professor publica separadamente.</p>';
+var key=nm(LIV[v.b]+" "+v.c),rel=faq().filter(function(x){return nm(x.q+" "+x.r).indexOf(key)>-1});
+var h='<p class="sub">Pergunte ao professor sobre <b>'+esc(ref)+"</b>. A mensagem já vai com a referência do texto.</p>";
+if(!(c.whatsapp||c.email||c.formulario))h+='<p class="empty">O professor ainda não informou um contato para dúvidas.</p>';
+else h+='<label>Seu nome (opcional)</label><input id="dp-n"><label>Sua dúvida</label><textarea id="dp-q" placeholder="Escreva aqui a sua pergunta"></textarea><div class="row">'+(c.whatsapp?'<button class="btn p" data-dv="pwa">Enviar pelo WhatsApp</button>':"")+(c.email?'<button class="btn" data-dv="pem">Enviar por e-mail</button>':"")+(c.formulario?'<a class="btn" target="_blank" rel="noopener" href="'+esc(c.formulario)+'">Abrir formulário</a>':"")+"</div>";
+if(rel.length)h+="<h2>Dúvidas já respondidas sobre este texto</h2>"+rel.map(function(x){return'<details class="card" style="--k:#14a094"><summary><h3>'+esc(x.q)+"</h3></summary><p>"+esc(x.r)+"</p></details>"}).join("");
+return h}
+$("lbq").onclick=function(){VP={b:+$("bl").value,c:+$("bc").value,vs:[],ch:true,ask:true};$("selbar").classList.add("hide");$("vp").classList.remove("hide");$("vpc").classList.add("hide");$("vpt").textContent=LIV[VP.b]+" "+VP.c+" (capítulo)";vpTab("d")};
 var SF="Todos",WL=null;
 function pane(n){["slist","sview","sed"].forEach(function(x){$(x).classList.toggle("hide",x!==n)})}
 function slist(){var l=S.serm.filter(function(s){return SF==="Todos"||(SF==="Prontos")===!!s.pronto}).sort(function(a,b){return(!!b.pronto-!!a.pronto)||b.upd-a.upd});
@@ -737,13 +749,14 @@ function openChapterLib(){VP={b:+$("bl").value,c:+$("bc").value,vs:[],ch:true};$
 $("lbc").onclick=openChapterLib;
 function closeVP(){$("vp").classList.add("hide");VP=null;selu()}
 $("selv").onclick=openVP;$("vpx").onclick=closeVP;
-async function vpTab(t){var v=VP;if(!v)return;if(v.ch)t="l";Array.prototype.forEach.call($("vp").querySelectorAll("[data-vt]"),function(b){b.classList.toggle("on",b.dataset.vt===t)});UZ={};$("vpb").innerHTML='<p class="empty">Carregando...</p>';var h="";
+async function vpTab(t){var v=VP;if(!v)return;if(v.ch)t=v.ask?"d":"l";Array.prototype.forEach.call($("vp").querySelectorAll("[data-vt]"),function(b){b.classList.toggle("on",b.dataset.vt===t)});UZ={};$("vpb").innerHTML='<p class="empty">Carregando...</p>';var h="";
 if(t==="t"){for(var i=0;i<TRS.length;i++){var r=TRS[i],txt="";try{var src=r[2]?await loadT(r[2]):BIBLE,ch=src[v.b]&&src[v.b][v.c-1];txt=ch?v.vs.map(function(n){return ch[n-1]?n+" "+ch[n-1]:""}).filter(Boolean).join("\n"):""}catch(e){}
 var o={tipo:"Anotação",tit:vref(v)+" ("+r[0]+")",ref:vref(v),aut:r[1],txt:txt,tag:["texto bíblico"]};
 h+='<article class="card" style="--k:var(--acc)"><div class="meta"><span class="chip2">'+esc(r[0])+"</span>"+esc(r[1])+"</div><p>"+esc(txt||"Este trecho não existe nessa tradução (a numeração pode variar).")+"</p>"+(txt?'<div class="row"><button class="btn s p" data-uz="'+ck(o)+'">Usar no sermão</button></div>':"")+"</article>"}
 var bs=BS[v.b],rg=rng(v.vs);
 h+='<h2>Outras traduções (abrem em outro site)</h2><p class="sub">ARA, NAA, NVI, NTLH e outras têm direitos autorais e não estão dentro do app. O link abre este mesmo trecho no Bíblia Online.</p><div class="row">'+[["ara","ARA"],["naa","NAA"],["nvi","NVI"],["ntlh","NTLH"],["nvt","NVT"],["arc","ARC"],["a21","A21"],["kja","KJA"],["bkj","KJF"]].map(function(x){return'<a class="btn s" target="_blank" rel="noopener" href="https://www.bibliaonline.com.br/'+x[0]+"/"+bs+"/"+v.c+"/"+rg+'+">'+x[1]+"</a>"}).join("")+"</div>"}
 else if(t==="l"){h=CLH(v)+'<div id="lbh"><p class="empty">Buscando nas suas obras...</p></div>'}
+else if(t==="d"){h=dvTab(v)}
 else if(t==="m"){h=marcTab()}
 else{var di=[],cp=[];all().forEach(function(e){if((e.tag||[]).indexOf("texto bíblico")>-1)return;prv(e.ref).forEach(function(p){if(p[0]!==v.b||p[1]!==v.c)return;if(!p[2]){if(cp.indexOf(e)<0)cp.push(e)}else if(v.vs.some(function(n){return n>=p[2]&&n<=(p[3]||p[2])})&&di.indexOf(e)<0)di.push(e)})});cp=cp.filter(function(e){return di.indexOf(e)<0});
 h=CLH(v)+'<div class="row"><button class="btn p" data-ai="1">Comentar este trecho (gerado por IA)</button></div><div id="aiout"></div><h2>Na sua biblioteca</h2><div id="lbh"><p class="empty">Buscando nas suas obras...</p></div>';
