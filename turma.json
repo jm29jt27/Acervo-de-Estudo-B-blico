@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado": "2026-12-02T02:34:49.197Z",
+ "atualizado": "2026-12-02T02:55:30.413Z",
  "sermoes": [
   {
    "apl": "",
@@ -112,13 +112,16 @@
   }
  ],
  "avisos": [],
- "contato": {
-  "whatsapp": "5584994118961",
-  "email": "",
-  "formulario": ""
- },
+ "contato": {},
  "duvidas": [],
  "arquivos": [],
  "obras": [],
- "calendario": []
+ "calendario": [
+  {
+   "id": "c1796179567297",
+   "d": "2026-12-06",
+   "t": "Lição 10",
+   "b": ""
+  }
+ ]
 }
