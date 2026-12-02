@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado": "2026-11-29T13:16:56.751Z",
+ "atualizado": "2026-12-02T02:34:49.197Z",
  "sermoes": [
   {
    "apl": "",
@@ -114,10 +114,11 @@
  "avisos": [],
  "contato": {
   "whatsapp": "5584994118961",
-  "email": "p.vieirajs@gmail.com",
+  "email": "",
   "formulario": ""
  },
  "duvidas": [],
  "arquivos": [],
- "obras": []
+ "obras": [],
+ "calendario": []
 }
